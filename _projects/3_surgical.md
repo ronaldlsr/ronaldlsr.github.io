@@ -2,7 +2,7 @@
 layout: page
 title: Physical AI for surgical robotics
 description: Robotic control, segmentation foundation models and patient image registration at LifeSync Robotics
-importance: 3
+importance: 4
 related_publications: false
 ---
 

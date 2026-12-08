@@ -2,7 +2,7 @@
 layout: page
 title: Membrane permeability from molecular simulation
 description: Free-energy calculations, GPU molecular dynamics and diffusion models of permeation through lipid membranes
-importance: 2
+importance: 3
 related_publications: false
 ---
 

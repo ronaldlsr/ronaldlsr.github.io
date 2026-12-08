@@ -8,10 +8,10 @@ middle_name: Chi Hang
 last_name: Tse
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ronald Chi Hang Tse, biological physicist working on sleep dynamics and learned representations of physiological signals.
+  Ronald Chi Hang Tse, researcher in biological physics and medical device R&D engineer and founder working in medical imaging, AI and physical AI for robot control.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
-keywords: biological physics, sleep dynamics, sleep regulation, foundation models, molecular dynamics, membrane permeability # add your own keywords or leave empty
+keywords: biological physics, medical devices, medical imaging, physical AI, robot control, sleep dynamics, sleep regulation, foundation models, molecular dynamics, membrane permeability, healthcare physical AI, medical robotics, traditional Chinese medicine, physiology # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🌙 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
