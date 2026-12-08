@@ -44,7 +44,7 @@ Biological physics · Sleep regulation and sleep dynamics · Stochastic dynamics
 
 ## Publications
 
-1. C. Tse. From Sleep Regulation to Learned Representations: A Critical Review of Sleep Dynamics and Foundation Models. Preprint.
+1. C. Tse. From Sleep Regulation to Learned Representations: A Critical Review of Sleep Dynamics and Foundation Models. Preprints.org, 2026. [doi:10.20944/preprints202612.0801.v1](https://doi.org/10.20944/preprints202612.0801.v1).
 2. C. H. Tse, J. Comer, S. K. S. Chu, Y. Wang, C. Chipot. Affordable Membrane Permeability Calculations: Permeation of Short-Chain Alcohols through Pure-Lipid Bilayers and a Mammalian Cell Membrane. *J. Chem. Theory Comput.* 15, 2913–2924. [doi:10.1021/acs.jctc.9b00022](https://doi.org/10.1021/acs.jctc.9b00022)
 3. C. H. Tse, J. Comer, Y. Wang, C. Chipot. Link between Membrane Composition and Permeability to Drugs. *J. Chem. Theory Comput.* 14, 2895–2909. [doi:10.1021/acs.jctc.8b00272](https://doi.org/10.1021/acs.jctc.8b00272)
 
